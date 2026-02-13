@@ -4,7 +4,7 @@ I'm Arman, a beginner front-end developer.
 
 I enjoy designing all kinds of landing pages.
 
-My tech stack: HTML, CSS (SCSS), JavaScript (React), Tailwind CSS.
+My tech stack: HTML, CSS (SCSS), JavaScript (React), Tailwind CSS, Next.js Basic (React)
 
 I have several projects, my favorite is an react online store.
 
